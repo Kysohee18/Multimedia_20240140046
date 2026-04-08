@@ -1,0 +1,27 @@
+
+body {
+    background-image: url('https://i.pinimg.com/736x/89/3c/d7/893cd7237899a4c4f765313b71c14176.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+h1 {
+    
+    font-family: 'DynaPuff', system-ui, sans-serif;
+    font-weight: 600;
+}
+
+h2 {
+    font-family: 'jetbrains mono', cursive;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    border: 1px solid #984ab0;
+    background: #b2d2ff;
+    color: #361500;
+    box-shadow: 1px 1px 2px #C69B7B;
+    border-radius: 10px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
